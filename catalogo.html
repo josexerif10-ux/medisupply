@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediSupply - Catálogo</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/icono.png">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-container">
+        <img src="assets/img/LOGO.png" alt="Logo MediSupply">
+        <div class="logo-text">
+            <h1>MediSupply</h1>
+            <span>Material sanitario y accesorios</span>
+        </div>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html" class="active">Catálogo</a>
+        <a href="about.html">Sobre mí</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="account.html">Cuenta</a>
+        <a href="carrito.html" class="cart-link">
+            🛒 <span data-cart-count>0</span>
+        </a>
+    </nav>
+</header>
+
+<main class="main">
+    <section class="section">
+        <header class="section-header">
+            <h2 class="section-title">Catálogo completo</h2>
+            <p>Explora todos los productos disponibles.</p>
+        </header>
+
+        <!-- Filtros -->
+        <div class="catalog-filters">
+            <input type="text" placeholder="Buscar producto..." class="input-text">
+            <select class="input-select">
+                <option value="">Todas las categorías</option>
+                <option value="crocs">Crocs sanitarios</option>
+                <option value="fonendos">Fonendoscopios</option>
+                <option value="libros">Libros de medicina</option>
+                <option value="funkos">Funkos sanitarios</option>
+            </select>
+        </div>
+
+        <!-- GRID DE PRODUCTOS -->
+        <div class="grid">
+            <!-- Ejemplo 1 -->
+            <article class="card product-card">
+                <img src="assets/img/libroanatomia.jfif" alt="Atlas de anatomía">
+                <div class="card-body">
+                    <h3>Atlas de Anatomía</h3>
+                    <p>Libro de referencia para estudiantes de ciencias de la salud.</p>
+                    <div class="card-price-row">
+                        <span class="price">120,00 €</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('atlas')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+            <article class="card product-card">
+                <img src="assets/img/fisica.jfif" alt="lIBRO DE FÍSICA MÉDICA">
+                <div class="card-body">
+                    <h3>Física médica</h3>
+                    <p>Este es mi libro de física médica</p>
+                    <div class="card-price-row">
+                        <span class="price">120,00 €</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('fisica')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <img src="assets/img/croc morado.png" alt="CROCs EN MORADO">
+                <div class="card-body">
+                    <h3>Crocs en morado</h3>
+                    <p>Estos son mis crocs chulos en morado</p>
+                    <div class="card-price-row">
+                        <span class="price">120,00 €</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('croc-morado')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+
+             <article class="card product-card">
+                <img src="assets/img/operando.jfif" alt="GORRO QUIRÚRGICO">
+                <div class="card-body">
+                    <h3>Gorro Quirúrgico</h3>
+                    <p>Gorro molón</p>
+                    <div class="card-price-row">
+                        <span class="price">120,00 €</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('gorro')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+            <article class="card product-card">
+                <img src="assets/img/fisiology.jfif" alt="Fisiología médica">
+                <div class="card-body">
+                    <h3>Fisiología médica</h3>
+                    <p>Con este libro apruebas 100%</p>
+                    <div class="card-price-row">
+                        <span class="price">120,00 €</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('fisiologia')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Aquí puedes duplicar y cambiar datos de más productos -->
+            <article class="card product-card">
+                <img src="assets/img/rojo.png" alt="Crocs blancas">
+                <div class="card-body">
+                    <h3>Crocs blancas con pins</h3>
+                    <p>Incluye pins sanitarios intercambiables.</p>
+                    <div class="card-price-row">
+                        <span class="price price-offer">29,90 € <span class="price-old">39,90 €</span></span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('crocs-blancas')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card product-card">
+                <img src="assets/img/FUNKO.jfif" alt="Funko enfermera">
+                <div class="card-body">
+                    <h3>Funko enfermera</h3>
+                    <p>Figura coleccionable edición sanitaria.</p>
+                    <div class="card-price-row">
+                        <span class="price price-offer">10,00 € <span class="price-old">15,00 €</span></span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="producto.html" class="btn btn-outline" onclick="verProducto('funko-enfermera')">Ver detalle</a>
+                        <button class="btn btn-secondary btn-add-cart">Añadir al carrito</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Añade más artículos según necesites -->
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2025 MediSupply · Catálogo de productos sanitarios</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="assets/script/script.js"></script>
+</body>
+</html>

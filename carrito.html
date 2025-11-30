@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediSupply - Carrito</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/icono.png">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-container">
+        <img src="assets/img/LOGO.png" alt="Logo MediSupply">
+        <div class="logo-text">
+            <h1>MediSupply</h1>
+            <span>Material sanitario y accesorios</span>
+        </div>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="about.html">Sobre mí</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="account.html">Cuenta</a>
+        <a href="carrito.html" class="cart-link active">
+            🛒 <span data-cart-count>0</span>
+        </a>
+    </nav>
+</header>
+
+<main class="main">
+    <section class="section">
+        <h2 class="section-title">Carrito de compra</h2>
+        <p id="cart-resumen" class="small"></p>
+
+        <div class="cart-grid">
+            <div class="card cart-table-wrapper">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Filas de ejemplo estáticas para la práctica -->
+                        <tr>
+                            <td>Atlas de Anatomía</td>
+                            <td>120,00 €</td>
+                            <td>1</td>
+                            <td>120,00 €</td>
+                        </tr>
+                        <tr>
+                            <td>Crocs blancas con pins</td>
+                            <td>29,90 €</td>
+                            <td>1</td>
+                            <td>29,90 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <aside class="card cart-summary">
+                <h3>Resumen</h3>
+                <p><strong>Total aproximado:</strong> 149,90 €</p>
+                <p class="small">
+                    * Los datos del carrito son simulados para la práctica.
+                </p>
+                <button class="btn btn-primary">Finalizar compra</button>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2025 MediSupply</p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

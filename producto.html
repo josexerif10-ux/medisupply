@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto - MediSupply</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/icono.png">
+</head>
+
+<body>
+
+<!-- HEADER (puedes copiar el mismo de index.html) -->
+<header class="header">
+    <div class="logo-container">
+        <img src="assets/img/LOGO.png" alt="Logo MediSupply">
+        <div class="logo-text">
+            <h1>MediSupply</h1>
+            <span>Material sanitario y accesorios</span>
+        </div>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="about.html">Sobre mí</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="account.html">Cuenta</a>
+        <a href="carrito.html" class="cart-link">🛒 <span data-cart-count>0</span></a>
+    </nav>
+</header>
+
+<!-- AQUÍ SE CARGA EL PRODUCTO -->
+<section class="section">
+    <div id="producto-detalle" class="product-view">
+        <!-- JavaScript insertará el contenido aquí -->
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 MediSupply · Proyecto académico para desarrollo de interfaces web</p>
+</footer>
+
+<script src="assets/script/script.js"></script>
+<script>
+    cargarProducto();  // LLAMA A LA FUNCIÓN PARA MOSTRAR EL PRODUCTO
+</script>
+
+</body>
+</html>

@@ -1,0 +1,278 @@
+/* =============================
+   RESET BÁSICO
+============================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #222;
+}
+
+/* =============================
+   SECCIONES
+============================= */
+.section {
+    max-width: 1100px;
+    margin: 3rem auto 0;
+    padding: 0 1rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.9rem;
+    font-style: italic;
+    margin: 1rem 0 2rem;
+}
+
+.section-gray {
+    background: #F4F9FF;
+    padding: 2.5rem 1.5rem;
+    border-radius: 12px;
+}
+
+/* =============================
+   HEADER
+============================= */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #F4F9FF;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e9e9ee;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-container img {
+    height: 50px;
+}
+
+.logo-text span {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.nav {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+    border-bottom-color: #0A74DA;
+    color: #0A74DA;
+}
+
+/* =============================
+   HERO
+============================= */
+.segundacabecera {
+    background: linear-gradient(135deg, #084C9E, #A8D3F0);
+    padding: 3rem 1.5rem;
+    border-radius: 0 0 12px 12px;
+    text-align: center;
+    color: white;
+    margin-bottom: 2.5rem;
+}
+
+/* =============================
+   BOTONES
+============================= */
+.btn {
+    display: inline-block;
+    padding: 0.65rem 1.25rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primario {
+    background: #0A74DA;
+    color: white;
+}
+
+.btn-secundario {
+    background: #0A74DA;
+    color: white;
+}
+
+.btn:hover {
+    filter: brightness(0.9);
+}
+
+/* =============================
+   GRID
+============================= */
+.grid {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.grid-4 {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+/* =============================
+   TARJETAS
+============================= */
+.card {
+    background: white;
+    padding: 1.25rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-category img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card-price-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+/* =============================
+   PRECIOS
+============================= */
+.price {
+    font-size: 1.35rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #0A74DA, #27C4A8);
+    color: transparent;
+    -webkit-background-clip: text;
+}
+
+.price-offer {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0A74DA;
+    display: flex;
+    flex-direction: column;
+}
+
+.price-old {
+    font-size: 0.95rem;
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* =============================
+   SOBRE MÍ
+============================= */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about-photo img {
+    width: 250px;
+    height: 250px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* =============================
+   PRODUCTO INDIVIDUAL
+============================= */
+.producto-detalle {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.producto-imagen {
+    width: 300px;
+    border-radius: 12px;
+}
+
+/* =============================
+   CUENTA / REGISTRO
+============================= */
+.account-grid {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.input-text {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #e9e9ee;
+    border-radius: 12px;
+    margin-top: 5px;
+}
+
+.error-box {
+    display: none;
+    background: #ffebeb;
+    border-left: 4px solid #d60000;
+    color: #900;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* =============================
+   FOOTER
+============================= */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 800px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
